@@ -1,0 +1,15 @@
+{
+  "name": "Caimán Digital",
+  "short_name": "Caimán Digital",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#040609",
+  "theme_color": "#48f000",
+  "icons": [
+    {
+      "src": "images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
